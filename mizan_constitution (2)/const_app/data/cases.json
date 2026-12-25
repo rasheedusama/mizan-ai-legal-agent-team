@@ -1,0 +1,232 @@
+{
+ "title": "Landmark constitutional cases of Pakistan (Phase 1: curated and sourced)",
+ "note": "Each entry lists its source. Entries with verified=false have a citation that still needs checking against a law report.",
+ "cases": [
+  {
+   "id": "tamizuddin",
+   "name": "Federation of Pakistan v. Maulvi Tamizuddin Khan",
+   "citation": "PLD 1955 Federal Court 240",
+   "court": "Federal Court",
+   "year": 1955,
+   "articles": [],
+   "topics": "dissolution of Constituent Assembly Governor General doctrine of necessity dominion",
+   "verified": true,
+   "summary": "The Federal Court, led by Chief Justice Muhammad Munir, supported the Governor-General's dissolution of the first Constituent Assembly. It treated the Governor-General, not the Assembly, as the sovereign authority and used the doctrine of necessity. Justice A. R. Cornelius dissented.",
+   "ur": "Federal Court ne Governor-General ke Constituent Assembly tor dene ke faislay ko durust qarar diya (doctrine of necessity). Justice Cornelius ne ikhtilaf kiya.",
+   "source": "https://en.wikipedia.org/wiki/Federation_of_Pakistan_v._Maulvi_Tamizuddin_Khan"
+  },
+  {
+   "id": "dosso",
+   "name": "State v. Dosso",
+   "citation": "PLD 1958 SC 533",
+   "court": "Supreme Court",
+   "year": 1958,
+   "articles": [],
+   "topics": "martial law 1958 revolution Kelsen doctrine of necessity abrogation Constitution validity",
+   "verified": true,
+   "summary": "The Supreme Court upheld the 1958 martial law as legitimate, using Hans Kelsen's theory that a successful revolution can create a new legal order. It found the Laws (Continuance in Force) Order 1958 valid and the 1956 Constitution abrogated.",
+   "ur": "Supreme Court ne 1958 ke martial law ko jaiz qarar diya (Kelsen ka nazariya). 1956 ka Constitution khatam mana gaya.",
+   "source": "https://en.wikipedia.org/wiki/Dosso_case"
+  },
+  {
+   "id": "asma",
+   "name": "Miss Asma Jilani v. Government of the Punjab",
+   "citation": "PLD 1972 SC 139",
+   "court": "Supreme Court",
+   "year": 1972,
+   "articles": [],
+   "topics": "martial law Yahya Khan usurper Dosso overruled legality success of coup",
+   "verified": true,
+   "summary": "The Supreme Court rejected the Dosso approach and held that General Yahya Khan's martial law was an illegal usurpation, not a lawful revolution. Success alone did not give legality.",
+   "ur": "Supreme Court ne Dosso ka usool radd kiya aur Yahya Khan ke martial law ko ghair-qanooni qabza qarar diya.",
+   "source": "https://open-exam-prep.com/study-guides/pk-law-gat/constitutional-history/asma-nusrat"
+  },
+  {
+   "id": "nusrat",
+   "name": "Begum Nusrat Bhutto v. Chief of Army Staff",
+   "citation": "PLD 1977 SC 657",
+   "court": "Supreme Court",
+   "year": 1977,
+   "articles": [],
+   "topics": "martial law 1977 Zia doctrine of necessity conditional validation 1973 Constitution",
+   "verified": true,
+   "summary": "The Supreme Court validated General Zia-ul-Haq's 1977 takeover under a conditional doctrine of necessity, tied to temporary and limited purposes. The 1973 Constitution was not treated as permanently destroyed.",
+   "ur": "Supreme Court ne 1977 ke takhta-ulat ko mashroot 'zaroorat ke usool' par jaiz mana; 1973 ka Constitution khatam nahi hua.",
+   "source": "https://open-exam-prep.com/study-guides/pk-law-gat/constitutional-history/asma-nusrat"
+  },
+  {
+   "id": "benazir88",
+   "name": "Benazir Bhutto v. Federation of Pakistan",
+   "citation": "PLD 1988 SC 416",
+   "court": "Supreme Court",
+   "year": 1988,
+   "articles": [
+    "184"
+   ],
+   "topics": "public interest litigation locus standi Article 184(3) fundamental rights enforcement standing",
+   "verified": true,
+   "summary": "The Supreme Court read Article 184(3) broadly. It held that the traditional rule of locus standi (who may sue) can be relaxed in suitable public-interest cases about enforcing fundamental rights.",
+   "ur": "Supreme Court ne Article 184(3) ko wasee maani diye: aam masail mein bunyadi huqooq ke liye locus standi ki sakht shart narm ki ja sakti hai.",
+   "source": "https://en.wikipedia.org/wiki/Article_184(3)_of_the_Constitution_of_Pakistan"
+  },
+  {
+   "id": "darshan",
+   "name": "Darshan Masih v. The State",
+   "citation": "PLD 1990 SC 513",
+   "court": "Supreme Court",
+   "year": 1990,
+   "articles": [
+    "184",
+    "11"
+   ],
+   "topics": "bonded labour letter petition suo motu epistolary jurisdiction human rights Article 184(3) forced labour",
+   "verified": true,
+   "summary": "The Supreme Court accepted an informal communication about bonded labour and treated it as a human-rights petition. This became a turning point for the Court's suo motu (self-started) and letter-petition jurisdiction under Article 184(3). Bonded and forced labour is dealt with in Article 11.",
+   "ur": "Supreme Court ne bonded labour par ek khat ko human-rights petition ke tor par suna. Yeh suo motu aur khat par sunwai ka mor tha. Jabri mazdoori ka zikr Article 11 mein hai.",
+   "source": "https://en.wikipedia.org/wiki/Article_184(3)_of_the_Constitution_of_Pakistan"
+  },
+  {
+   "id": "nawaz93",
+   "name": "Muhammad Nawaz Sharif v. President of Pakistan",
+   "citation": "PLD 1993 SC 473",
+   "court": "Supreme Court",
+   "year": 1993,
+   "articles": [
+    "58"
+   ],
+   "topics": "dissolution National Assembly Article 58(2)(b) President dismissal Prime Minister restored",
+   "verified": true,
+   "summary": "The Supreme Court struck down the President's dissolution of the National Assembly (under the then Article 58(2)(b)) on the facts of the case and restored the Assembly and the government. Note: Article 58 has since been amended and the President's power to dissolve is limited.",
+   "ur": "Supreme Court ne Sadar ke National Assembly tor dene ke hukm ko ghair-qanooni qarar de kar Assembly aur hukumat bahal ki. Article 58 ab tabdeel ho chuka hai.",
+   "source": "https://open-exam-prep.com/study-guides/pk-law-gat/constitutional-history/1990s-2000s-cases"
+  },
+  {
+   "id": "shehla",
+   "name": "Shehla Zia v. WAPDA",
+   "citation": "PLD 1994 SC 693",
+   "court": "Supreme Court",
+   "year": 1994,
+   "articles": [
+    "9"
+   ],
+   "topics": "right to life environment health electromagnetic grid station dignity Article 9 pollution",
+   "verified": true,
+   "summary": "The Supreme Court read the right to life in Article 9 broadly: life includes the amenities and dignity a person in a free country should enjoy. It said people are entitled to legal protection from electromagnetic-field hazards from power installations such as grid stations.",
+   "ur": "Supreme Court ne Article 9 (zindagi ka haq) ko wasee maani diye: zindagi mein waqar aur bunyadi sahooliyat shamil hain, aur grid station jaise khatray se qanooni tahaffuz ka haq hai.",
+   "source": "https://elaw.org/resource/zia-v-wapda-p-l-d-1994-supreme-court-693"
+  },
+  {
+   "id": "aljehad",
+   "name": "Al-Jehad Trust v. Federation of Pakistan (Judges' case)",
+   "citation": "PLD 1996 SC 324",
+   "court": "Supreme Court",
+   "year": 1996,
+   "articles": [
+    "175A"
+   ],
+   "topics": "appointment of judges consultation Chief Justice seniority independence of judiciary Judicial Commission",
+   "verified": true,
+   "summary": "The Supreme Court held that appointments to the superior courts need 'meaningful consultation', strengthened seniority norms and reduced executive discretion. The procedure has since changed: judges are now appointed under Article 175A.",
+   "ur": "Supreme Court ne kaha ke ucchi adaalton ke jajon ki tainati mein 'ba-maani mashwara' zaroori hai. Ab tareeqa Article 175A ke tehat hai.",
+   "source": "https://open-exam-prep.com/study-guides/pk-law-gat/constitutional-history/1990s-2000s-cases"
+  },
+  {
+   "id": "zafar",
+   "name": "Zafar Ali Shah v. General Pervez Musharraf",
+   "citation": "PLD 2000 SC 869",
+   "court": "Supreme Court",
+   "year": 2000,
+   "articles": [],
+   "topics": "1999 coup Musharraf doctrine of necessity validation time-bound return to democracy judicial review",
+   "verified": true,
+   "summary": "The Supreme Court validated the 1999 military takeover on grounds of necessity, but with conditions and limits, including a time-bound return to democracy, and it kept the power of judicial review.",
+   "ur": "Supreme Court ne 1999 ke takhta-ulat ko shartoon ke sath jaiz mana, jin mein muqarrara muddat mein jamhooriyat ki bahali shamil thi.",
+   "source": "https://open-exam-prep.com/study-guides/pk-law-gat/constitutional-history/1990s-2000s-cases"
+  },
+  {
+   "id": "asfandyar",
+   "name": "Khan Asfandyar Wali v. Federation of Pakistan",
+   "citation": "PLD 2001 SC 607",
+   "court": "Supreme Court",
+   "year": 2001,
+   "articles": [],
+   "topics": "NAB Ordinance accountability fundamental rights National Accountability Bureau",
+   "verified": true,
+   "summary": "The NAB Ordinance (accountability law) was tested against fundamental rights. The framework was largely upheld and rights-violating features were addressed.",
+   "ur": "NAB Ordinance ko bunyadi huqooq ki kasauti par parkha gaya; dhancha zyada tar barqarar raha aur huqooq ke khilaf shiqain theek ki gayin.",
+   "source": "https://open-exam-prep.com/study-guides/pk-law-gat/constitutional-history/1990s-2000s-cases"
+  },
+  {
+   "id": "pco",
+   "name": "Sindh High Court Bar Association v. Federation of Pakistan (PCO Judges case)",
+   "citation": "31 July 2009 (reported as PLD 2009 SC 879)",
+   "court": "Supreme Court",
+   "year": 2009,
+   "articles": [],
+   "topics": "emergency 3 November 2007 Musharraf Provisional Constitutional Order PCO judges unconstitutional",
+   "verified": false,
+   "summary": "The Supreme Court declared that General Musharraf's 3 November 2007 emergency and the measures taken under it were unconstitutional and of no legal effect.",
+   "ur": "Supreme Court ne 3 November 2007 ki emergency aur is ke tehat ke iqdamaat ko ghair-aaini aur be-asar qarar diya.",
+   "source": "https://en.wikipedia.org/wiki/PCO_Judges_case"
+  },
+  {
+   "id": "liaquat",
+   "name": "Liaquat Hussain v. Federation of Pakistan",
+   "citation": "1999 (reporter citation to be verified)",
+   "court": "Supreme Court",
+   "year": 1999,
+   "articles": [],
+   "topics": "military courts civilians Pakistan Armed Forces Acting in Aid of Civil Power Ordinance 1998 unconstitutional",
+   "verified": false,
+   "summary": "The Supreme Court declared the 1998 Pakistan Armed Forces (Acting in Aid of Civil Power) Ordinance, which set up military trials, unconstitutional with no legal effect (22 February 1999).",
+   "ur": "Supreme Court ne 1998 ke Armed Forces (Acting in Aid of Civil Power) Ordinance ko ghair-aaini aur be-asar qarar diya (22 Feb 1999).",
+   "source": "https://en.wikipedia.org/wiki/List_of_cases_of_the_Supreme_Court_of_Pakistan"
+  },
+  {
+   "id": "dba",
+   "name": "District Bar Association, Rawalpindi v. Federation of Pakistan",
+   "citation": "2015 (reporter citation to be verified)",
+   "court": "Supreme Court",
+   "year": 2015,
+   "articles": [
+    "239"
+   ],
+   "topics": "18th 21st amendment basic structure salient features judicial review of constitutional amendments military courts terrorism",
+   "verified": false,
+   "summary": "A 17-judge bench held that the Court can review constitutional amendments for implied limits found in the Constitution's salient features, but twelve of seventeen judges upheld the 18th, 19th and 21st Amendments. The 21st Amendment set up military courts to try people linked to terrorist groups; it expired in 2017.",
+   "ur": "17 jajon ke bench ne mana ke Court Constitution ki tarmeemon ka jaiza le sakti hai, lekin 12 jajon ne 18ween, 19ween aur 21ween tarmeem ko durust rakha. 21ween tarmeem se fauji adaalatein bani thin (2017 mein khatam).",
+   "source": "https://www.iconnectblog.com/district-bar-association-rawalpindi-v-federation-of-pakistan-marbury-style-strategic-judicial-empowerment/"
+  },
+  {
+   "id": "sami18",
+   "name": "Sami Ullah Baloch v. Abdul Karim Nousherwani",
+   "citation": "PLD 2018 SC 405 (C.A. 233 of 2015, decided 13 April 2018)",
+   "court": "Supreme Court",
+   "year": 2018,
+   "articles": [
+    "62"
+   ],
+   "topics": "Article 62(1)(f) disqualification sadiq ameen honest lifetime disqualification qualifications member Parliament",
+   "verified": true,
+   "summary": "The Supreme Court held that failing the qualifications in Article 62(1)(f) (honest and righteous) is a permanent bar for as long as the court declaration stands. This was later overruled in January 2024 (see the next case).",
+   "ur": "Supreme Court ne kaha ke Article 62(1)(f) ki shart par poora na utarna umar bhar ki na-ahli hai. Yeh faisla January 2024 mein ulta diya gaya.",
+   "source": "https://en.wikipedia.org/wiki/Sami_Ullah_Baloch_v._Abdul_Karim_Nousherwani"
+  },
+  {
+   "id": "sami24",
+   "name": "Lifetime disqualification case (overruling Sami Ullah Baloch)",
+   "citation": "Civil Appeal 982 of 2018, decided 8 January 2024",
+   "court": "Supreme Court (7-member bench)",
+   "year": 2024,
+   "articles": [
+    "62",
+    "63"
+   ],
+   "topics": "Article 62(1)(f) lifetime disqualification struck down five years Elections Act section 232 Nawaz Sharif Tareen",
+   "verified": true,
+   "summary": "By 6 to 1 (Chief Justice Qazi Faez Isa leading; Justice Yahya Afridi dissenting) the Supreme Court struck down lifetime disqualification under Article 62(1)(f) and overruled Sami Ullah Baloch (PLD 2018 SC 405). Disqualification now lasts five years under Section 232(2) of the Elections Act, 2017, added in 2023.",
+   "ur": "6-1 ki aksariyat se Supreme Court ne Article 62(1)(f) ke tehat umar bhar ki na-ahli khatam ki aur Sami Ullah Baloch ko palat diya. Ab na-ahli 5 saal ki hai (Elections Act 2017, section 232(2)).",
+   "source": "https://english.aaj.tv/news/30346979"
+  }
+ ]
+}
